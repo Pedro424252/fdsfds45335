@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "gaksbagis",
+  "version": "${version}",
+  "name": "GaksMC Bağış Efekti",
+  "description": "Yayın için bağış modu: gelen paraya göre seviyeli efektler (sarı, mor, kara delik, nükleer).",
+  "environment": "client",
+  "entrypoints": { "client": ["com.gaksmc.bagis.GaksBagis"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}
